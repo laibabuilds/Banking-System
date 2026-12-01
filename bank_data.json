@@ -1,0 +1,34 @@
+{
+    "accounts": [
+        {
+            "name": "Layba",
+            "cnic": "1234567890123",
+            "account_number": "1717545683",
+            "salt": "f001d6470f52610f01bf303bd69d8db2",
+            "password_hash": "d000a96dda8f70a08a8d2b7f74ed557bce47cc395fb576955f4f21b9b32497c7",
+            "balance": 0,
+            "transactions": []
+        },
+        {
+            "name": "faizan",
+            "cnic": "1234567890098",
+            "account_number": "9104442231",
+            "salt": "fd42c22f82f9d79a2996d2031ab413e4",
+            "password_hash": "693c9a2935701e63bde3c46729706d0b7b47b20d044594b36219d4b0899895da",
+            "balance": 490000,
+            "created_at": "2026-11-12T11:17:19.050542",
+            "transactions": [
+                {
+                    "type": "Deposit",
+                    "amount": 500000,
+                    "date": "12-11-2026 11:19 AM"
+                },
+                {
+                    "type": "Withdrawal",
+                    "amount": 10000,
+                    "date": "12-11-2026 11:19 AM"
+                }
+            ]
+        }
+    ]
+}
